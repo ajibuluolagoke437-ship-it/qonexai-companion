@@ -28,6 +28,16 @@ section{display:none}
 <button class="green" onclick="go('demo')">3. Demo Tour</button>
 </section>
 
+<section id="demo">
+<h2>Dashboard Tour</h2>
+<p class="warn">DEMO ONLY - NOT LIVE - Robots INERT</p>
+<p id="demoText">Welcome to the QonexAI Companion demo.</p>
+<button class="green" onclick="nextDemo()">▶ Demo Tour</button>
+<button class="orange" onclick="go('interest')">Show Interest</button>
+<button class="blue" onclick="go('dashboard')">View Front Dashboard</button>
+<button class="grey" onclick="go('home')">← Back</button>
+</section>
+ 
 <section id="register">
 <h2>Register</h2>
 <p>Join the queue. No payment. No activation.</p>
@@ -52,24 +62,7 @@ section{display:none}
 <p id="intMsg"></p>
 <button class="grey" onclick="go('home')">← Back</button>
 </section>
-
-<section id="demo">
-<h2>Dashboard Tour</h2>
-<p class="warn">DEMO ONLY - NOT LIVE - Robots INERT</p>
-<p id="demoText">Welcome to the QonexAI Companion demo.</p>
-<button class="green" onclick="nextDemo()">▶ Demo Tour</button>
-<button class="grey" onclick="go('home')">← Back</button>
-</section>
-
-<section id="dashboard">
-<h2>Front Dashboard</h2>
-<p class="warn">DEMO ONLY - NOT LIVE - Robots INERT</p>
-<img src="1798281795703.jpg" alt="QonexAI Front Dashboard">
-<button class="grey" onclick="go('home')">← Back</button>
-</section>
-
-</div>
-
+ 
 </div>
 <script>
 var step=0;
