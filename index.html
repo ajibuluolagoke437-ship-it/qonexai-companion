@@ -15,6 +15,7 @@ button{display:block;width:100%;padding:16px;margin:14px 0;border:0;border-radiu
 input,select{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:0;box-sizing:border-box;font-size:16px}
 section{display:none}
 .warn{color:#ffcc80;font-weight:bold}
+img{max-width:100%;height:auto;border-radius:12px}
 </style>
 </head>
 <body>
@@ -58,6 +59,7 @@ section{display:none}
 <p class="warn">DEMO ONLY - NOT LIVE - Robots INERT</p>
 <p id="demoText">Welcome to the QonexAI Companion demo.</p>
 <button class="green" onclick="nextDemo()">▶ Demo Tour</button>
+<button class="blue" onclick="go('dashboard')">View Front Dashboard</button>
 <button class="grey" onclick="go('home')">← Back</button>
 </section>
 
@@ -65,10 +67,9 @@ section{display:none}
 <h2>Front Dashboard</h2>
 <p class="warn">DEMO ONLY - NOT LIVE - Robots INERT</p>
 <img src="1798281795703.jpg" alt="QonexAI Front Dashboard">
-<button class="grey" onclick="go('home')">← Back</button>
+<button class="grey" onclick="go('demo')">← Back to Demo Tour</button>
+<button class="grey" onclick="go('home')">← Back Home</button>
 </section>
-
-</div>
 
 </div>
 <script>
@@ -107,7 +108,7 @@ function nextDemo(){
   document.getElementById("demoText").textContent=steps[step];
 }
 var h=location.hash.replace("#","");
-if(["register","interest","demo"].indexOf(h)>-1){go(h);}else{go("home");}
+if(["register","interest","demo","dashboard"].indexOf(h)>-1){go(h);}else{go("home");}
 </script>
 </body>
 </html>
